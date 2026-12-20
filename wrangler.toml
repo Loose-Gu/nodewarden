@@ -2,6 +2,9 @@ name = "nodewarden"
 main = "src/index.ts"
 compatibility_date = "2024-01-01"
 
+[placement]
+mode = "smart"
+
 [build]
 command = "npm run build"
 
@@ -17,7 +20,8 @@ crons = [ "*/5 * * * *" ]
 
 [[d1_databases]]
 binding = "DB"
-database_name = "nodewarden-db"
+database_name = "nodewarden-db-apac"
+database_id = "2687bd12-edaa-4002-baae-171eee0dae63"
 
 [[durable_objects.bindings]]
 name = "NOTIFICATIONS_HUB"
@@ -29,7 +33,7 @@ class_name = "BackupTransferRunner"
 
 [[r2_buckets]]
 binding = "ATTACHMENTS"
-bucket_name = "nodewarden-attachments"
+bucket_name = "nodewarden-attachments-apac"
 
 [[migrations]]
 tag = "v1-notifications-hub"
